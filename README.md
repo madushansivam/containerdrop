@@ -7,7 +7,7 @@ Node.js · Express · Docker (multi-stage Alpine) · AWS EC2 · Linux
 
 ## What It Does
 Task management REST API containerized with a 55MB multi-stage Docker image.
-Deployed manually to AWS EC2 via SSH.
+Local Docker deployment. EC2 deployment in progress.
 
 ## Run It
 ```bash
